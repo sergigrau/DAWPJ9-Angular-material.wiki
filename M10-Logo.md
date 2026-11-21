@@ -9,9 +9,9 @@ Carregar dades des d'assets i visualitzar-les.
 ## Què fa
 - Mostra una imatge (`logo_clot.png`).
 - Carrega un JSON local (`assets/dades.json`).
-- Renderitza una taula de persones.
+- Renderitza una taula de persones amb `@for` si hi ha dades i mostra un missatge alternatiu si no n'hi ha, amb `@if`.
 
 ## Conceptes clau
 - Càrrega de fitxers d'`assets`
-- Render condicional amb `*ngIf`
-- Iteració amb `*ngFor`
+- Render condicional amb `@if`
+- Iteració amb `@for` i seguiment dels elements

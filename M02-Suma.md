@@ -9,9 +9,9 @@ Treballar entrades d'usuari i esdeveniments per fer operacions bàsiques.
 ## Què fa
 - Llegeix dos valors des d'inputs.
 - Permet sumar i restar amb botons.
-- Mostra condicionalment missatges segons el resultat (`negatiu`, `major que 10`).
+- Mostra condicionalment missatges segons el resultat (negatiu o superior a 10) amb `@if`.
 
 ## Conceptes clau
 - Event binding `(click)`
 - Interpolació `{{ }}`
-- Directiva `*ngIf`
+- Control de flux integrat `@if`

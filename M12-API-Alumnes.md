@@ -10,10 +10,12 @@ Consumir una API des d'un servei Angular i gestionar l'estat de càrrega.
 ## Què fa
 - Consulta alumnes des d'un backend local.
 - Inclou acció per afegir alumne.
-- Gestiona estats `loading` i resposta de diferents formats.
+- Mostra l'estat de càrrega amb `@if` i la llista d'alumnes amb `@for`.
+- Gestiona respostes de diferents formats.
 - Inclou exemple de reproducció d'àudio via Blob.
 
 ## Conceptes clau
 - `HttpClient`
 - `Observable`
 - Patró component + servei
+- Control de flux integrat `@if` i `@for`
